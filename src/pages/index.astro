@@ -38,6 +38,17 @@
     place-items: center;
   }
 
+  h1 {
+    font-family: "Hiragino Sans W6";
+    font-size: 7rem;
+    margin: 0;
+  }
+
+  ::selection {
+    color: var(--background-color);
+    background-color: var(--text-color);
+  }
+
   .light-mode,
   .dark-mode {
     display: none;
@@ -61,11 +72,5 @@
     .dark-mode {
       display: inline;
     }
-  }
-
-  h1 {
-    font-family: "Hiragino Sans W6";
-    font-size: 7rem;
-    margin: 0;
   }
 </style>

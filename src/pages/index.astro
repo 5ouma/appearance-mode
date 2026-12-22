@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=0.4" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>Appearance Mode</title>
+    <meta
+      name="description"
+      content="🌗 Show which appearance mode your device is in"
+    />
+  </head>
+  <body>
+    <h1>
+      <span class="no-pref">No Pref</span>
+      <span class="light-mode">Light Mode</span>
+      <span class="dark-mode">Dark Mode</span>
+    </h1>
+  </body>
+</html>
+
+<style>
+  :root {
+    color-scheme: light dark;
+    --light: #f4f4f4;
+    --dark: #1a1a1a;
+    --text-color: light-dark(var(--dark), var(--light));
+    --background-color: light-dark(var(--light), var(--dark));
+  }
+
+  body {
+    color: var(--text-color);
+    background-color: var(--background-color);
+    display: grid;
+    min-height: 100vh;
+    margin: 0;
+    place-items: center;
+  }
+
+  .light-mode,
+  .dark-mode {
+    display: none;
+  }
+
+  @media (prefers-color-scheme: light) {
+    .no-pref {
+      display: none;
+    }
+
+    .light-mode {
+      display: inline;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .no-pref {
+      display: none;
+    }
+
+    .dark-mode {
+      display: inline;
+    }
+  }
+
+  h1 {
+    font-family: "Hiragino Sans W6";
+    font-size: 7rem;
+    margin: 0;
+  }
+</style>

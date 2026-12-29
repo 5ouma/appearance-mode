@@ -4,8 +4,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check:astro": "tsc --noEmit --runExternalCode",
-    "check:biome": "biome check"
+    "check": "tsc --noEmit --runExternalCode",
+    "lint": "biome check"
   },
   "dependencies": {
     "astro": "7.5.3"
